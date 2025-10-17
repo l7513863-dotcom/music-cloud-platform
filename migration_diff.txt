@@ -1,0 +1,24 @@
+
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\.gitignore
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\check_db.js
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\check_files.js
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\diff_report.txt
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\migration.log
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\migration_diff.txt
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\music.db
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\package-lock.json
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\package.json
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\README.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\server.js
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\start.bat
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\test_migration.js
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\vercel.json
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\一键部署操作指南.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\云部署指南.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\开发指南.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\故障排除指南.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\示例使用教程.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\部署检查清单.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\部署状态检查清单.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\项目完成总结.md
+	  			C:\Users\pandalx\CodeBuddy\20251013155255\项目总结.md
